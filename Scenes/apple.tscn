@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c10x48xnpfnw3"]
+
+[ext_resource type="Script" uid="uid://m3sefh5mjtld" path="res://Scripts/apple.gd" id="1_ir1en"]
+[ext_resource type="Texture2D" uid="uid://bc2qx8chfyvqj" path="res://Art/apple.png" id="1_v3gsn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ir1en"]
+
+[node name="Apple" type="Node2D" unique_id=699549987]
+script = ExtResource("1_ir1en")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=475744075]
+position = Vector2(20, 20)
+texture = ExtResource("1_v3gsn")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=282205449]
+position = Vector2(7, 8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=340058444]
+position = Vector2(13, 12)
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_ir1en")
