@@ -4,7 +4,7 @@ const GRID_WIDTH = 28
 const GRID_HEIGHT = 19
 var is_moving := false
 @export var speed : float
-var last_pos
+@export var last_pos : Vector2
 var snake_body = preload("res://Scenes/SnakeBody.tscn")
 var inputs = {"right": Vector2.RIGHT,
 			"left": Vector2.LEFT,

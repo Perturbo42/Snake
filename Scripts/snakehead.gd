@@ -2,7 +2,7 @@ class_name SnakeHead extends Snake
 
 var last_dir 
 var tail : Snake
-
+signal spawn_apple
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -36,7 +36,7 @@ func _process(delta: float) -> void:
 func move(dir):
 	if is_moving or !dir: return
 	is_moving = true
-	last_pos = position
+	last_pos = global_position
 	var target_pos = position + inputs[dir] * CELL_SIZE
 	var tween = create_tween()
 	tween.tween_property(self, "position", target_pos, speed)\
@@ -48,6 +48,19 @@ func move(dir):
 func grow():
 	var body = snake_body.instantiate()
 	body.parent_segment = tail
+	tail = body
 	body.last_pos = tail.position
 	add_child(body)
 	pass
+
+func _on_area_2d_area_entered(area: Area2D) -> void:
+	print("ENTERED:", area.name, " TYPE:", area.get_class())
+	if area is Apple:
+		call_deferred("_eat_apple", area)
+		
+	pass # Replace with function body.
+
+func _eat_apple(area:Apple):
+	grow()
+	spawn_apple.emit()
+	area.kill()

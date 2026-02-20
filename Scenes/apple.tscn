@@ -5,14 +5,13 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ir1en"]
 
-[node name="Apple" type="Node2D" unique_id=699549987]
+[node name="Apple" type="Area2D" unique_id=965965284]
+collision_layer = 4
 script = ExtResource("1_ir1en")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=340058444]
+scale = Vector2(1.9, 1.9)
+shape = SubResource("RectangleShape2D_ir1en")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=475744075]
 texture = ExtResource("1_v3gsn")
-
-[node name="Area2D" type="Area2D" parent="." unique_id=282205449]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=340058444]
-scale = Vector2(1.9, 1.9)
-shape = SubResource("RectangleShape2D_ir1en")

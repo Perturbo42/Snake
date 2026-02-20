@@ -5,13 +5,14 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3lnuk"]
 
-[node name="SnakeBody" type="Node2D" unique_id=394243565]
+[node name="SnakeBody" type="Node2D" unique_id=1804826279]
 script = ExtResource("1_3lnuk")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1338594173]
 texture = ExtResource("1_lxjgr")
 
-[node name="Area2D" type="Area2D" parent="." unique_id=165425860]
+[node name="Area2D" type="Area2D" parent="." unique_id=1358823533]
+collision_layer = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=656710272]
 scale = Vector2(1.9, 1.9)

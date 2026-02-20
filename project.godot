@@ -47,6 +47,12 @@ right={
 ]
 }
 
+[layer_names]
+
+2d_physics/layer_1="SnakeHead"
+2d_physics/layer_2="SnakeBody"
+2d_physics/layer_3="Apple"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

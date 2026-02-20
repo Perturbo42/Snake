@@ -12,10 +12,10 @@ func _process(delta: float) -> void:
 func move_to_parent():
 	if is_moving: return
 	is_moving = true
-	last_pos = position
+	last_pos = global_position
 	var target_pos = parent_segment.last_pos
 	var tween = create_tween()
-	tween.tween_property(self, "position", target_pos, speed)\
+	tween.tween_property(self, "global_position", target_pos, speed)\
 		.set_trans(Tween.TRANS_LINEAR)\
 		.set_ease(Tween.EASE_IN_OUT)
 	tween.finished.connect(func(): is_moving = false)
