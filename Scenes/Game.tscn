@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://cuhg20xdbonnx"]
 
 [ext_resource type="Script" uid="uid://cyuabk4wh4rr1" path="res://Scripts/game.gd" id="1_iukft"]
-[ext_resource type="PackedScene" uid="uid://cj4iw3w8uxlio" path="res://Scenes/snake.tscn" id="2_gl6un"]
+[ext_resource type="PackedScene" uid="uid://cj4iw3w8uxlio" path="res://Scenes/snakehead.tscn" id="2_gl6un"]
 
 [node name="Game" type="Node2D" unique_id=1843957947]
 script = ExtResource("1_iukft")
 
-[node name="Snake" parent="." unique_id=1110711720 instance=ExtResource("2_gl6un")]
+[node name="SnakeHead" parent="." unique_id=1110711720 instance=ExtResource("2_gl6un")]
+position = Vector2(20, 20)

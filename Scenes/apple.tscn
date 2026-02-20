@@ -9,13 +9,10 @@
 script = ExtResource("1_ir1en")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=475744075]
-position = Vector2(20, 20)
 texture = ExtResource("1_v3gsn")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=282205449]
-position = Vector2(7, 8)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=340058444]
-position = Vector2(13, 12)
-scale = Vector2(2, 2)
+scale = Vector2(1.9, 1.9)
 shape = SubResource("RectangleShape2D_ir1en")

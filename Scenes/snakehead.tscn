@@ -1,20 +1,19 @@
 [gd_scene format=3 uid="uid://cj4iw3w8uxlio"]
 
-[ext_resource type="Script" uid="uid://d04ndsinhmfy" path="res://Scripts/snake.gd" id="1_pox6b"]
-[ext_resource type="Texture2D" uid="uid://d183iom14pgd8" path="res://Art/snake.png" id="2_rku0m"]
+[ext_resource type="Script" uid="uid://d04ndsinhmfy" path="res://Scripts/snakehead.gd" id="1_pox6b"]
+[ext_resource type="Texture2D" uid="uid://tvarialaioe3" path="res://Art/snakeHead.png" id="2_73rpk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lmvgn"]
 
-[node name="Snake" type="Node2D" unique_id=1110711720]
+[node name="SnakeHead" type="Node2D" unique_id=1110711720]
 script = ExtResource("1_pox6b")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2042662141]
-position = Vector2(20, 20)
-texture = ExtResource("2_rku0m")
+texture_filter = 1
+texture = ExtResource("2_73rpk")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=797799008]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1046013199]
-position = Vector2(20, 20)
-scale = Vector2(2, 2)
+scale = Vector2(1.9, 1.9)
 shape = SubResource("RectangleShape2D_lmvgn")
